@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#07090e">
+  <title>MGU Store · Aplikacje BMW iDrive 7 — Przewodnik i Możliwości</title>
+  <meta name="description" content="Przewodnik po możliwościach aplikacji dla BMW iDrive 7 (MGU Store): YouTube RideTube, mapy i Yanosik na zegarach Cockpit+, motywy zegarów, xDrive OFF, klapa wydechu, DPF/GPF, eDrive, pomiary 0–100 / 100–200 i Drive Recorder 360°.">
+  <link rel="icon" type="image/png" href="assets/icons/mgu_store.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="m-stripe" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <img src="assets/icons/mgu_store.png" alt="" width="34" height="34" class="brand-icon">
+        <span class="brand-text">
+          <strong>MGU Store</strong>
+          <small>BMW iDrive 7 · Przewodnik</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="Nawigacja główna">
+        <a href="#mozliwosci">Możliwości</a>
+        <a href="#aplikacje">Aplikacje</a>
+        <a href="#zrodla">Źródła</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            BMW Seria G · iDrive 7 (MGU) · 60 FPS GPU
+          </div>
+          <h1>Nowe aplikacje dla <span class="accent">iDrive 7</span> w&nbsp;MGU&nbsp;Store</h1>
+          <p class="lead">
+            <strong>MGU Store</strong> to otwarty sklep z aplikacjami instalowany bezpośrednio w systemie iDrive 7.
+            Aplikacje działają obok fabrycznego menu BMW, czytają na żywo dane z modułów auta, są obsługiwane
+            pokrętłem iDrive oraz dotykiem i renderują grafikę z prędkością <strong>60 kl./s</strong> na własnym silniku GPU.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#aplikacje">Przeglądaj wszystkie aplikacje</a>
+            <a class="btn btn-ghost" href="#zrodla">Jak dodać repozytoria</a>
+          </div>
+          <div class="hero-stats" aria-label="Kluczowe parametry">
+            <div class="stat-pill">
+              <strong>27</strong>
+              <span>opisanych aplikacji ID7</span>
+            </div>
+            <div class="stat-pill">
+              <strong>60 fps</strong>
+              <span>natywne renderowanie GPU</span>
+            </div>
+            <div class="stat-pill">
+              <strong>0 kabli</strong>
+              <span>po instalacji czyta z OBD/UDS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <div class="showcase-head">
+              <span class="showcase-badge">Podgląd na żywo z auta · 60 FPS</span>
+              <span class="showcase-title">Redline · M Vitals · Cockpit+ · RideTube</span>
+            </div>
+            <div class="showcase-stage">
+              <img src="assets/media/redline.gif" alt="Animacja aplikacji Redline na ekranie BMW iDrive 7" width="1600" height="520" decoding="async">
+            </div>
+            <p class="showcase-foot">
+              Zrzut z silnika graficznego <code>mgu-renderd</code> — płynne wskazówki i światła zmiany biegu zamiast klatkujących obrazków PNG.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAJWAŻNIEJSZE MOŻLIWOŚCI -->
+    <section id="mozliwosci" class="section capabilities-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Najważniejsze funkcje</span>
+          <h2>Co dokładnie zyskujesz po instalacji MGU&nbsp;Store?</h2>
+          <p>Kliknij wybraną funkcję poniżej, aby przejść bezpośrednio do aplikacji, która ją realizuje.</p>
+        </div>
+
+        <div class="cap-grid">
+          <button type="button" class="cap-card" data-jump="ridetube">
+            <img src="assets/icons/ridetube.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>YouTube podczas jazdy</strong>
+              <p>Natywny klient <b>RideTube</b>: dźwięk przez audio auta, tryb podcastu w trasie oraz opcja wideo podczas jazdy po odblokowaniu w ustawieniach.</p>
+              <span class="cap-link">RideTube →</span>
+            </div>
+          </button>
+
+          <button type="button" class="cap-card" data-jump="live_adjustments">
+            <img src="assets/icons/live_adjustments.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>xDrive OFF (napęd RWD)</strong>
+              <p>Odłączenie przedniej osi przez fabryczną funkcję sterownika DSC (<code>LMV_FUNKTION</code>) z poziomu ekranu iDrive lub przycisku Cancel na kierownicy — do kolejnego zapłonu.</p>
+              <span class="cap-link">Engine Config →</span>
+            </div>
+          </button>
+
+          <button type="button" class="cap-card" data-jump="dpf_monitor">
+            <img src="assets/icons/dpf_monitor.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>Stan DPF (Diesel) i GPF (Benzyna)</strong>
+              <p>Masa sadzy i popiołu, temperatury spalin, różnica ciśnień, historia i status wypalania w <b>DPF/OPF Monitor</b> oraz wbudowane odczyty w <b>Service</b> i <b>Live Data</b>.</p>
+              <span class="cap-link">DPF / OPF Monitor →</span>
+            </div>
+          </button>
+
+          <button type="button" class="cap-card" data-jump="edrive">
+            <img src="assets/icons/edrive.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>Stan baterii (Hybryda PHEV / 48V / EV / 12V)</strong>
+              <p>Kondycja baterii HV (SOH), napięcia i temperatury ogniw, realny zasięg, zużycie klimatyzacji, dziennik ładowań, układy 48V oraz akumulator 12V.</p>
+              <span class="cap-link">eDrive →</span>
+            </div>
+          </button>
+
+          <button type="button" class="cap-card" data-jump="car_vitals">
+            <img src="assets/icons/car_vitals.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>Parametry silnika i temperatury</strong>
+              <p>Doładowanie, moc, moment, temp. oleju, płynu, dolotu (IAT) i skrzyni ZF 8HP, ciśnienie paliwa HPFP/LPFP, korekty, zapłon i wypadanie zapłonów.</p>
+              <span class="cap-link">M Vitals &amp; Live Data →</span>
+            </div>
+          </button>
+
+          <button type="button" class="cap-card" data-jump="live_adjustments">
+            <img src="assets/icons/live_adjustments.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>Otwarcie prawej klapy wydechu na stałe</strong>
+              <p>Pełne otwarcie lub zamknięcie klapy w tłumiku, tryb OEM albo automatyczne otwieranie w trybie Sport i z kierownicy — bez montażu zewnętrznego modułu.</p>
+              <span class="cap-link">Engine Config →</span>
+            </div>
+          </button>
+
+          <button type="button" class="cap-card" data-jump="draggy">
+            <img src="assets/icons/draggy.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>Pomiary 0–100, 100–200 i 1/4 mili</strong>
+              <p>Stoper przyspieszenia ze startu zatrzymanego i z rolki, weryfikacja nachylenia drogi (VALID / INVALID jak w Dragy), hamowanie 100–0 oraz wirtualna hamownia.</p>
+              <span class="cap-link">Drag Timer →</span>
+            </div>
+          </button>
+
+          <button type="button" class="cap-card" data-jump="cockpit_plus">
+            <img src="assets/icons/cockpit_plus.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>Mapy na zegarach + Yanosik</strong>
+              <p>Google Maps, Waze i Apple Maps z CarPlay / Android Auto na zegarach KOMBI4 w trybie <b>FullView</b> lub <b>Comfort Wings</b>, plus polskie ostrzeżenia <b>Yanosik</b> i widżety BC.</p>
+              <span class="cap-link">Cockpit+ PL →</span>
+            </div>
+          </button>
+
+          <button type="button" class="cap-card" data-jump="cluster_themes">
+            <img src="assets/icons/cluster_themes.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>Motywy zegarów</strong>
+              <p>14 kompletnych stylów cyfrowego licznika: GT3, M8, M view (M3/M4/M5), Sport, Vector, Track, Drag, Rally, Retro 80s i inne — z mapą pośrodku i zmianą pod tryb jazdy.</p>
+              <span class="cap-link">Cluster Themes →</span>
+            </div>
+          </button>
+
+          <button type="button" class="cap-card" data-jump="driverecorder">
+            <img src="assets/icons/driverecorder.png" alt="" width="48" height="48" loading="lazy">
+            <div class="cap-body">
+              <strong>Drive Recorder (kamery 360°)</strong>
+              <p>Ciągłe nagrywanie obrazu z kamer Surround View 360° (lub przód+tył) z zapisem 20 s wstecz + 10 s w przód i eksportem MP4 na USB — nawet bez aktywacji OTA BMW.</p>
+              <span class="cap-link">Drive Recorder →</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SILNIK 60 FPS -->
+    <section class="section engine-section">
+      <div class="container engine-box">
+        <div class="engine-copy">
+          <span class="section-eyebrow">Dlaczego to działa tak płynnie?</span>
+          <h2>Silnik GPU <code>mgu-renderd</code>: prawdziwe 60 kl./s zamiast pokazu slajdów</h2>
+          <p>
+            Fabryczne SDK BMW pozwala aplikacjom wysyłać tylko skompresowane obrazki PNG przez procesor Atom, co ogranicza
+            odświeżanie do zaledwie kilku klatek na sekundę. Aplikacje w MGU Store korzystają z natywnego silnika
+            <strong>OpenGL ES 2</strong> (<code>mgu-renderd</code> / <code>mgu-render</code>), który rysuje wektory bezpośrednio na karcie
+            graficznej Intel HD w aucie — pełny ekran, bez dolnego paska przycisków, w idealnej synchronizacji z ekranem.
+          </p>
+          <ul class="engine-metrics">
+            <li><strong>~1,1 ms</strong> średni czas klatki na GPU</li>
+            <li><strong>60 FPS</strong> płynne wskazówki i światła zmiany biegu</li>
+            <li><strong>Pełny ekran</strong> bez zbędnych ramek i obcinania obrazu</li>
+          </ul>
+        </div>
+        <div class="engine-media">
+          <button type="button" class="media-trigger" data-lightbox-src="assets/media/compare.gif" data-lightbox-caption="Porównanie: u góry standardowy tryb PNG (~10 FPS), u dołu silnik GPU mgu-renderd (60 FPS)">
+            <img src="assets/media/compare.gif" alt="Porównanie płynności 10 FPS PNG vs 60 FPS GPU" width="800" height="520" loading="lazy" decoding="async">
+            <span class="zoom-hint">Powiększ porównanie</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATALOG APLIKACJI -->
+    <section id="aplikacje" class="section catalog-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Katalog MGU Store · iDrive 7</span>
+          <h2>Wszystkie aplikacje i opis ich możliwości</h2>
+          <p>
+            Obejmuje pełny pakiet domyślny instalowany ze sklepem MGU Store oraz najpopularniejsze aplikacje społecznościowe dla BMW iDrive 7.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar" id="toolbar">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <input
+              id="appSearch"
+              type="search"
+              placeholder="Szukaj aplikacji lub funkcji (np. xDrive, DPF, klapa, YouTube, 0-100, zegary)..."
+              autocomplete="off"
+              aria-label="Szukaj aplikacji lub funkcji"
+            >
+            <button type="button" id="clearSearch" class="clear-btn" hidden aria-label="Wyczyść wyszukiwanie">✕</button>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Kategorie aplikacji">
+            <button type="button" class="pill active" data-filter="all">Wszystkie <span class="count" id="count-all">27</span></button>
+            <button type="button" class="pill" data-filter="default">Domyślne MGU Store <span class="count" id="count-default">17</span></button>
+            <button type="button" class="pill" data-filter="performance">Osiągi &amp; Pomiary</button>
+            <button type="button" class="pill" data-filter="engine">Silnik, Wydech &amp; xDrive</button>
+            <button type="button" class="pill" data-filter="filters-ev">DPF / GPF &amp; Hybryda</button>
+            <button type="button" class="pill" data-filter="cluster">Zegary, Mapy &amp; HUD</button>
+            <button type="button" class="pill" data-filter="media-cam">YouTube, Kamery &amp; Wnętrze</button>
+          </div>
+        </div>
+
+        <div id="catalogStatus" class="catalog-status" aria-live="polite"></div>
+
+        <div id="appsGrid" class="apps-grid">
+          <!-- Renderowane dynamicznie przez app.js -->
+        </div>
+
+        <div id="emptyState" class="empty-state" hidden>
+          <p>Nie znaleziono aplikacji pasujących do zapytania.</p>
+          <button type="button" id="resetFilters" class="btn btn-ghost">Pokaż wszystkie aplikacje</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ŹRÓDŁA W MGU STORE -->
+    <section id="zrodla" class="section sources-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Konfiguracja MGU Store</span>
+          <h2>Skąd pochodzą aplikacje i jak dodać dodatkowe źródła?</h2>
+          <p>
+            Po zainstalowaniu samego sklepu <strong>MGU Store</strong> część repozytoriów jest dodana automatycznie.
+            Pozostałe (m.in. polski <strong>Cockpit+</strong>, <strong>RideTube</strong> czy <strong>Cluster Themes</strong>) dodajesz w kilka sekund w menu
+            <em>MGU Store → Sources → Add source</em> (lub z poziomu przeglądarki w telefonie przez QR <em>Phone access</em>).
+          </p>
+        </div>
+
+        <div class="sources-grid" id="sourcesGrid">
+          <!-- Renderowane dynamicznie przez app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- KOMPATYBILNOŚĆ I FAQ -->
+    <section id="faq" class="section faq-section">
+      <div class="container faq-layout">
+        <div class="compat-box">
+          <span class="section-eyebrow">Kompatybilność i bezpieczeństwo</span>
+          <h2>Jakie BMW obsługują MGU Store?</h2>
+          <ul class="check-list">
+            <li class="ok">
+              <strong>BMW z systemem iDrive 7 (jednostka MGU)</strong>
+              <span>Modele serii G (głównie roczniki ok. 2019–2022, np. Seria 3 G20/G21, Seria 4 G22/G26, Seria 5 G30/G31 LCI, Seria 8 G14/G15/G16, X3 G01 LCI / X4 G02 LCI, X5 G05, X6 G06, X7 G07, Z4 G29).</span>
+            </li>
+            <li class="ok">
+              <strong>Fabryczne menu zostaje nienaruszone</strong>
+              <span>Aplikacje pojawiają się jako kafelki w menu Aplikacje obok menu BMW. Wszystko jest w pełni odwracalne.</span>
+            </li>
+            <li class="warn">
+              <strong>Wymagania instalacji wstępnej MGU Store</strong>
+              <span>Odblokowanie dostępu root SSH na jednostce MGU (za pomocą kabla ENET i komputera — wymagana kopia kodowania i ponowne sparowanie BMW Digital Key). Gdy MGU Store jest już na aucie, kolejne aplikacje i aktualizacje instalujesz jednym kliknięciem z ekranu auta przez Wi-Fi / hotspot.</span>
+            </li>
+            <li class="no">
+              <strong>Starsze iDrive 6 (NBT Evo) oraz nowe iDrive 8.5 / 9</strong>
+              <span>Nie są obsługiwane przez MGU Store. (Część aplikacji ma również warianty pod iDrive 8, ale część narzędzi — m.in. Cockpit+, RideTube czy Cluster Themes — jest przygotowana stricte dla iDrive 7).</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="faq-box">
+          <span class="section-eyebrow">Pytania i odpowiedzi</span>
+          <h2>Najczęstsze pytania (FAQ)</h2>
+          <div class="faq-list" id="faqList">
+            <!-- Renderowane przez app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand"><strong>MGU Store · Przewodnik iDrive 7</strong></p>
+        <p class="footer-note">
+          Projekt społeczności open-source, niepowiązany z BMW AG. Ikony, zrzuty ekranu oraz animacje pochodzą z oficjalnych repozytoriów autorów:
+          <a href="https://github.com/cauliflowermossgrape/idrive7-apps" target="_blank" rel="noopener">idrive7-apps</a>,
+          <a href="https://github.com/bmw-apps/cockpit-plus-pl" target="_blank" rel="noopener">bmw-apps/cockpit-plus-pl</a>,
+          <a href="https://github.com/JustAnotherPU/ridetube" target="_blank" rel="noopener">JustAnotherPU/ridetube</a>,
+          <a href="https://github.com/robertnisipeanu/mgu-store" target="_blank" rel="noopener">mgu-store</a>,
+          <a href="https://github.com/robertnisipeanu/idrive-apps" target="_blank" rel="noopener">idrive-apps</a>,
+          <a href="https://github.com/bimmer-lab/apps" target="_blank" rel="noopener">bimmer-lab/apps</a>,
+          <a href="https://github.com/sas46/idrive7_dpf_app" target="_blank" rel="noopener">sas46/idrive7_dpf_app</a>,
+          <a href="https://github.com/IterioDev/car-apps" target="_blank" rel="noopener">IterioDev/car-apps</a>,
+          <a href="https://github.com/hexlay/idrive7-system-monitor" target="_blank" rel="noopener">hexlay/idrive7-system-monitor</a>.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#top">Do góry ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Zamknij podgląd">✕</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="">
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <button type="button" id="backToTop" class="back-top" aria-label="Wróć na górę" hidden>↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
